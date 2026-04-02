@@ -86,14 +86,6 @@ GOMAXPROCS=1 taskset -c 3 go test -bench . -run '^$' -count=5 ./...
 chrt -f 80 taskset -c 3 env GOMAXPROCS=1 BENCH_PERIOD_NS=100000 go test -bench . -run '^$' -count=5 ./...
 ```
 
-## Publish checklist
-
-Update before publishing:
-- `go.mod` module path
-- `cmd/jitterbench/main.go` import path
-- README badge URLs
-- LICENSE owner/year
-
 ## Limitations
 
 - Linux only
